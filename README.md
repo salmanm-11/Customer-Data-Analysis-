@@ -114,6 +114,72 @@ The workbook [`Customer Data Analysis final 1.xlsx`](Customer%20Data%20Analysis%
 
 ---
 
+### 📑 Excel Sheet-by-Sheet Visual Showcase
+
+#### 1. Shopping & Transaction Distribution by Gender (`shopping distribution according`)
+Evaluates overall transaction volumes across female vs. male customer segments.
+- **Key Insight:** Female shoppers completed **59,482 transactions** compared to **39,975 male transactions**, establishing females as the primary retail footfall driver.
+
+![Sheet 1 - Shopping Distribution by Gender](assets/excel/01_shopping_distribution.png)
+
+---
+
+#### 2. Product Units Sold by Gender (`Gender did we sell more product`)
+Quantifies physical product volume (units sold) with dynamic Gender slicers and horizontal 3D bar visualization.
+- **Key Insight:** Female customers purchased **178,659 units** vs. **120,053 units** by male shoppers (a difference of over 58,600 products).
+
+![Sheet 2 - Total Products Sold](assets/excel/02_gender_products_sold.png)
+
+---
+
+#### 3. Monetary Revenue Contribution by Gender (`gender generated more revenue`)
+Financial summarization comparing gross revenue between male and female cohorts across 2021–2023 with an interactive `invoice_date` timeline.
+- **Key Insight:** Females generated **₹15,02,07,136 (59.7%)** vs. Males **₹10,12,98,658 (40.3%)** out of **₹25.15 Cr** total revenue.
+
+![Sheet 3 - Revenue by Gender](assets/excel/03_gender_revenue.png)
+
+---
+
+#### 4. Product Sales Share Percentage (`Total Products Sold by Gender`)
+Standardized percentage split of purchasing behavior across genders over time.
+- **Key Insight:** Female share accounts for **59.81%** of overall units sold, while male share accounts for **40.19%**.
+
+![Sheet 4 - Sales Percentage](assets/excel/04_total_products_by_gender.png)
+
+---
+
+#### 5. Revenue Mapped Across Age Groups (`revenue acc to age`)
+Pivot table and stacked column chart displaying female and male spending behavior across 11 structured age brackets (18–72).
+- **Key Insight:** Strong spending stability across age groups 23–67 (~₹2.3M–₹2.4M per cohort) with a sharp tapering in the 68–72 age group (₹95.6L).
+
+![Sheet 5 - Revenue According to Age](assets/excel/05_revenue_according_to_age.png)
+
+---
+
+#### 6. Product Category Distribution Across Age Cohorts (`age catg sell more products`)
+Cross-tabular matrix showing percentage share of all 8 product categories (Books, Clothing, Cosmetics, F&B, Shoes, Souvenirs, Technology, Toys) across age groups.
+- **Key Insight:** Clothing dominates every single age segment with **34.67%** total product share, followed by Cosmetics (15.22%) and Food & Beverage (14.82%).
+
+![Sheet 6 - Category Distribution](assets/excel/06_age_category_products.png)
+
+---
+
+#### 7. Age Category Revenue Contribution (`age catg revenue`)
+Cumulative revenue generation per age bracket with custom age slicers and bar chart.
+- **Key Insight:** Ages 38–42 generated the peak revenue of **₹2.49 Cr**, closely followed by ages 43–47 (**₹2.46 Cr**) and 23–27 (**₹2.45 Cr**).
+
+![Sheet 7 - Age Category Revenue](assets/excel/07_age_category_revenue.png)
+
+---
+
+#### 8. Cleaned Master Transactional Dataset (`Customer Data`)
+Master dataset featuring 99,458 transaction rows with standard data types and verified integrity.
+- **Fields:** `invoice_no`, `customer_id`, `gender`, `age`, `category`, `quantity`, `price`, `payment_method`, `invoice_date`, `shopping_mall`.
+
+![Sheet 8 - Master Customer Data](assets/excel/08_customer_data_master.png)
+
+---
+
 ## 💡 Key Business Insights
 
 1. **Female Buyers Drive the Retail Engine:**
@@ -226,9 +292,18 @@ Key DAX formulas engineered to power the KPI cards and dynamic aggregations:
 ```text
 Customer-Data-Analysis-Power-BI/
 │
-├── assets/                                           # Dashboard visual assets and screenshots
-│   ├── dashboard_overview.png                       # High-resolution screenshot of Overview page
-│   └── dashboard_detailed.png                       # High-resolution screenshot of Detailed Breakdown page
+├── assets/                                           # Dashboard & Excel visual screenshots
+│   ├── dashboard_overview.png                       # High-resolution Power BI Overview screenshot
+│   ├── dashboard_detailed.png                       # High-resolution Power BI Detailed Breakdown screenshot
+│   └── excel/                                       # High-resolution Excel worksheet screenshots
+│       ├── 01_shopping_distribution.png
+│       ├── 02_gender_products_sold.png
+│       ├── 03_gender_revenue.png
+│       ├── 04_total_products_by_gender.png
+│       ├── 05_revenue_according_to_age.png
+│       ├── 06_age_category_products.png
+│       ├── 07_age_category_revenue.png
+│       └── 08_customer_data_master.png
 │
 ├── data/                                            # Project raw dataset
 │   └── customer_data.csv                            # Source transactional dataset (99,457 records)
