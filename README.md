@@ -240,16 +240,10 @@ Customer-Data-Analysis-Power-BI/
 
 ---
 
-## 👥 Project Team & Credits
+
 
 - **Salman Mohammed** ([GitHub Profile](https://github.com/salmanm-11))
-- **Bhavani**
-- **Rubha**
-- **Puneeth Kumar Reddy**
-
-- **Project ID:** `PRDA-05`
-- **Team ID:** `PT1D-CDA-JAN-26-1135`
-- **Domain:** Retail & Customer Shopping Analytics
+Retail & Customer Shopping Analytics
 
 ---
 
