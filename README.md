@@ -1,23 +1,25 @@
 # 🛍️ Customer Data Analysis & Shopping Behavior Dashboard
 
 [![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Excel](https://img.shields.io/badge/Microsoft_Excel-Pivot_Tables_&_Charts-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/excel)
 [![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-blue?style=for-the-badge)](https://learn.microsoft.com/en-us/dax/)
 [![Power Query](https://img.shields.io/badge/Power_Query-ETL_Transformation-orange?style=for-the-badge)](https://learn.microsoft.com/en-us/power-query/)
 [![Data Size](https://img.shields.io/badge/Records-99%2C457-green?style=for-the-badge)]()
 [![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)]()
 
-An end-to-end business intelligence and data analytics project developed in **Microsoft Power BI** analyzing **99,457+ retail shopping transactions** across 10 major shopping malls between **2021 and 2023**. 
+An end-to-end retail analytics and business intelligence project developed across **Microsoft Excel** and **Microsoft Power BI**, analyzing **99,457+ retail shopping transactions** across 10 major shopping malls between **2021 and 2023**.
 
-This project transforms raw transactional data into interactive, actionable executive dashboards to uncover customer shopping behavior, demographic patterns, product category performance, and payment method adoption.
+This project demonstrates a complete analytics lifecycle: from exploratory data analysis (EDA), multi-dimensional pivot tables, interactive slicers, and timelines in **Microsoft Excel**, to advanced ETL, DAX measures, and interactive executive dashboards in **Power BI**.
 
 ---
 
 ## 📌 Table of Contents
 - [Executive Summary](#-executive-summary)
 - [Key Performance Indicators (KPIs)](#-key-performance-indicators-kpis)
-- [Interactive Dashboards](#-interactive-dashboards)
+- [Interactive Dashboards (Power BI)](#-interactive-dashboards-power-bi)
   - [Page 1: Customer Overview & Demographics](#page-1-customer-overview--demographics)
   - [Page 2: Deep-Dive Category & Payment Analysis](#page-2-deep-dive-category--payment-analysis)
+- [Exploratory Data Analysis in Excel](#-exploratory-data-analysis-in-excel)
 - [Key Business Insights](#-key-business-insights)
 - [Strategic Recommendations](#-strategic-recommendations)
 - [Dataset Architecture & Dictionary](#-dataset-architecture--dictionary)
@@ -31,13 +33,14 @@ This project transforms raw transactional data into interactive, actionable exec
 
 ## 🚀 Executive Summary
 
-Retail enterprises generate vast transaction volumes, yet extracting meaningful customer purchasing patterns across demographics, mall locations, and payment modes is challenging without intuitive BI solutions.
+Retail enterprises generate vast transaction volumes across stores, products, and payment channels. Extracting actionable customer purchasing patterns requires robust data modeling, exploratory analysis, and clear executive visualization.
 
 This project delivers:
 - **Comprehensive Demographic Profiling:** Analyzes age brackets and gender behavior to determine dominant customer segments.
 - **Product Category Insights:** Identifies high-margin and high-volume categories to optimize inventory turnover.
 - **Payment Method Preferences:** Tracks cash vs. card adoption to optimize checkout operations and digital payment campaigns.
 - **Geographic Mall Performance:** Evaluates footfall and revenue distributions across 10 shopping centers.
+- **Multi-Tool Analytical Architecture:** Combines deep Excel Pivot modeling with high-impact Power BI business intelligence dashboards.
 
 ---
 
@@ -56,7 +59,7 @@ This project delivers:
 
 ---
 
-## 🖥️ Interactive Dashboards
+## 🖥️ Interactive Dashboards (Power BI)
 
 ### Page 1: Customer Overview & Demographics
 Provides high-level KPI cards, interactive multi-attribute slicers, sales distribution by payment method, gender breakdown, and age-revenue correlation.
@@ -86,6 +89,28 @@ Investigates transaction counts, payment preferences within genders, and revenue
 5. **Payment Method by Gender (Horizontal Bar Chart):** Compares Cash, Credit Card, and Debit Card splits between male and female buyers.
 6. **Category-Wise Sales & Volume:** Product category comparison evaluating transaction frequency against revenue contribution.
 7. **Payment by Age Group:** Detailed breakdown of payment preferences across age demographics.
+
+---
+
+## 📊 Exploratory Data Analysis in Excel
+
+The workbook [`Customer Data Analysis final 1.xlsx`](Customer%20Data%20Analysis%20final%201.xlsx) serves as the primary quantitative modeling and exploratory data analysis (EDA) foundation. It features **8 dedicated worksheets** utilizing advanced Excel capabilities:
+
+| Worksheet Name | Analytical Purpose | Key Techniques |
+| :--- | :--- | :--- |
+| **`shopping distribution according`** | Evaluates mall-by-mall footfall and purchasing distribution | Pivot Tables, Mall Ranking |
+| **`Gender did we sell more product`** | Quantifies total product units purchased by gender | Pivot Aggregations, Volume Comparison |
+| **`gender generated more revenue`** | Compares monetary revenue contribution across genders | Financial Summarization, Percentage Splits |
+| **`Total Products Sold by Gender`** | Visual presentation of gender shopping behavior | Pivot Charts & Dynamic Slicers |
+| **`revenue acc to age`** | Analyzes revenue distribution mapped across individual age demographics | Age-Revenue Pivot Modeling |
+| **`age catg sell more products`** | Bins customers into age categories to determine high-volume buyers | Age Binning & Quantity Aggregation |
+| **`age catg revenue`** | Identifies top revenue-generating age brackets (38–42 cohort) | Multi-Level Pivot Summaries |
+| **`Customer Data`** | Cleaned transactional master table (99,458 records) | Structured Excel Table & Data Types |
+
+### Interactive Excel Features:
+- **Dynamic Slicers:** Instant slicing across `Age`, `Gender`, and `Product Category`.
+- **Date Timelines (`NativeTimeline_invoice_date`):** Time-period filtering across months, quarters, and years (2021–2023).
+- **Pivot Charts:** Visual comparisons linked to real-time slicer filters.
 
 ---
 
@@ -201,18 +226,20 @@ Key DAX formulas engineered to power the KPI cards and dynamic aggregations:
 ```text
 Customer-Data-Analysis-Power-BI/
 │
-├── assets/                                      # Dashboard visual assets and screenshots
-│   ├── dashboard_overview.png                  # High-resolution screenshot of Overview page
-│   └── dashboard_detailed.png                  # High-resolution screenshot of Detailed Breakdown page
+├── assets/                                           # Dashboard visual assets and screenshots
+│   ├── dashboard_overview.png                       # High-resolution screenshot of Overview page
+│   └── dashboard_detailed.png                       # High-resolution screenshot of Detailed Breakdown page
 │
-├── data/                                       # Project raw dataset
-│   └── customer_data.csv                       # Source transactional dataset (99,457 records)
+├── data/                                            # Project raw dataset
+│   └── customer_data.csv                            # Source transactional dataset (99,457 records)
 │
-├── CUSTOMER DATA ANALYSIS.pptx                 # Project presentation deck for stakeholders
-├── Customer_Data_Analysis_documentation.pdf    # Comprehensive project documentation report
-├── DASHBOARDs.pbix                             # Interactive Power BI Desktop project file
-├── .gitignore                                  # Git exclusion configuration
-└── README.md                                   # Professional project documentation
+├── Customer Data Analysis final 1.xlsx              # Comprehensive Excel EDA with Pivot Tables, Slicers & Timelines
+├── CUSTOMER DATA ANALYSIS.pptx                      # Project presentation deck for stakeholders
+├── Customer_Data_Analysis_documentation.pdf         # Comprehensive project documentation report
+├── DASHBOARDs.pbix                                  # Interactive Power BI Desktop project file
+├── LICENSE                                          # MIT License
+├── .gitignore                                       # Git exclusion configuration
+└── README.md                                        # Professional project documentation
 ```
 
 ---
@@ -221,6 +248,7 @@ Customer-Data-Analysis-Power-BI/
 
 ### Prerequisites
 - [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/) (Free download, Windows 10/11)
+- [Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel) (2016 or newer, to interact with Pivot Tables, Slicers & Timelines)
 - [Microsoft PowerPoint / PDF Reader](https://www.microsoft.com/) (To view presentation deck & documentation)
 
 ### Steps:
@@ -229,9 +257,11 @@ Customer-Data-Analysis-Power-BI/
    git clone https://github.com/salmanm-11/Customer-Data-Analysis-Power-BI.git
    cd Customer-Data-Analysis-Power-BI
    ```
-2. **Open the Dashboard:**
+2. **Explore the Excel Analytical Workbook:**
+   - Open `Customer Data Analysis final 1.xlsx`.
+   - Interact with the Pivot Tables, Slicers (`Age`, `Gender`, `Category`), and Timelines across the 7 dedicated analytical sheets.
+3. **Open the Power BI Dashboard:**
    - Double-click `DASHBOARDs.pbix` to launch the report in **Power BI Desktop**.
-3. **Explore the Visuals:**
    - Use the slicers on the left (Year/Month, Mall, Category, Age) to cross-filter across all charts interactively.
    - Switch between page tabs at the bottom to explore both summary and deep-dive views.
 4. **Review Documentation & Presentation:**
