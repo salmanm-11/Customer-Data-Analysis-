@@ -27,7 +27,7 @@ This project demonstrates a complete analytics lifecycle: from exploratory data 
 - [DAX Measures & Calculations](#-dax-measures--calculations)
 - [Repository Structure](#-repository-structure)
 - [How to Run This Project](#-how-to-run-this-project)
-- [Project Team & Credits](#-project-team--credits)
+- [Author & Contact](#-author--contact)
 
 ---
 
@@ -272,8 +272,11 @@ Customer-Data-Analysis-Power-BI/
 
 
 
-- **Salman Mohammed** ([GitHub Profile](https://github.com/salmanm-11))
-Retail & Customer Shopping Analytics
+## 👤 Author & Contact
+
+- **Salman Mohammed** — [GitHub Profile](https://github.com/salmanm-11)
+- **Role:** Data Analyst & BI Developer
+- **Domain:** Retail Analytics & Business Intelligence
 
 ---
 
